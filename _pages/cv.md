@@ -29,6 +29,11 @@ redirect_from:
   * Reinforcement Learning and Genetic Algorithms for Real-Time Strategy Games
   * Advisor: Prof. [Junliang Xing](https://pi.cs.tsinghua.edu.cn/lab/people/jlxing/en/)
 
+## Awards
+
+* StarCraft: multiple-time champion and runner-up in the Collegiate Star League (高校星联赛) and the National Open (全民实力赛)
+* 4th place (team), 2018 AIIDE StarCraft AI Competition
+
 ## Publications
 
 <ul>{% for post in site.publications reversed %}
@@ -54,7 +59,12 @@ redirect_from:
 * 2017–2018：中国科学院自动化研究所
   * 科研实习生，模式识别国家重点实验室 · 智能博弈课题组
   * 研究方向：即时战略游戏强化学习、遗传算法
-  * 合作导师：[邢军亮](https://pi.cs.tsinghua.edu.cn/lab/people/jlxing/en/) 研究员
+  * 合作导师：[兴军亮](https://pi.cs.tsinghua.edu.cn/lab/people/jlxing/en/) 研究员
+
+## 获奖经历
+
+* 星际争霸：多次获得高校星联赛、全民实力赛的冠军、亚军
+* 2018 AIIDE 星际争霸 AI 挑战赛第四名（所在团队）
 
 ## 论文发表
 
