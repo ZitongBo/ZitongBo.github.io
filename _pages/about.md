@@ -67,14 +67,14 @@ redirect_from:
       <div class="lp-bio">
         <h2>Towards Artificial General Intelligence</h2>
         <p>I received my Ph.D. from the <a href="https://www.is.cas.cn/">Institute of Software, Chinese Academy of Sciences</a>, where my research covered real-time systems, embedded AI, and reinforcement learning. I was fortunate to be advised by Prof. Ying Qiao at the Human-Computer Interaction Technology and Intelligent Information Processing Laboratory.</p>
-        <p>I previously worked with Prof. <a href="https://pi.cs.tsinghua.edu.cn/lab/people/jlxing/en/">Junliang Xing</a> at the Institute of Automation, CAS. We placed 3rd and 4th in the CIG 2017 and AIIDE 2018 StarCraft AI competitions. I am a Grandmaster-level StarCraft player and passionate about applying AI to games.</p>
+        <p>From 2017 to 2018, I worked with Prof. <a href="https://pi.cs.tsinghua.edu.cn/lab/people/jlxing/en/">Junliang Xing</a> in the Intelligent Game Research Group at the State Key Laboratory of Pattern Recognition, Institute of Automation, Chinese Academy of Sciences, researching reinforcement learning and genetic algorithms for real-time strategy games. Our team placed 4th in the 2018 AIIDE StarCraft AI Competition. I am a Grandmaster-level StarCraft player and am passionate about applying AI to games.</p>
         <div class="lp-pullquote">Building embodied systems that connect language, reasoning, and action in the real world.</div>
       </div>
       <div>
         <div class="lp-caption lp-mono" style="margin-bottom: 14px;">Trajectory</div>
         <ul class="lp-exp">
           <li>
-            <span class="lp-year">2024 —</span>
+            <span class="lp-year">2025 —</span>
             <span class="lp-role">Xiaomi Robotics Lab · Senior Algorithm Engineer</span>
           </li>
           <li>
@@ -83,7 +83,7 @@ redirect_from:
           </li>
           <li>
             <span class="lp-year">2017 — 18</span>
-            <span class="lp-role">CASIA · Research Intern</span>
+            <span class="lp-role">CASIA NLPR · Intelligent Game Group</span>
           </li>
           <li>
             <span class="lp-year">2014 — 18</span>
@@ -99,7 +99,7 @@ redirect_from:
       <div class="lp-bio">
         <h2>迈向通用人工智能</h2>
         <p>博士毕业于<a href="https://www.is.cas.cn/">中国科学院软件研究所</a>，研究方向涵盖实时系统、嵌入式 AI 与强化学习，师从乔颖研究员（人机交互技术与智能信息处理实验室）。</p>
-        <p>曾在中国科学院自动化研究所与<a href="https://pi.cs.tsinghua.edu.cn/lab/people/jlxing/en/">邢军亮</a>研究员合作，分别在 CIG 2017 和 AIIDE 2018 星际争霸 AI 竞赛中获得第三名和第四名。星际争霸宗师段位玩家，热衷于将 AI 应用于游戏领域。</p>
+        <p>2017—2018 年，我在中科院自动化所模式识别国家重点实验室智能博弈课题组与<a href="https://pi.cs.tsinghua.edu.cn/lab/people/jlxing/en/">邢军亮</a>研究员合作，从事即时战略游戏强化学习与遗传算法研究。所在团队在 2018 AIIDE 星际争霸 AI 挑战赛中获得第四名。我也是星际争霸宗师段位玩家，热衷于将 AI 应用于游戏领域。</p>
         <div class="lp-pullquote">用视觉-语言-动作模型，架起智能规划与真实世界机器人操作之间的桥梁。</div>
       </div>
       <div>
@@ -115,7 +115,7 @@ redirect_from:
           </li>
           <li>
             <span class="lp-year">2017 — 18</span>
-            <span class="lp-role">中科院自动化所 · 科研实习</span>
+            <span class="lp-role">中科院自动化所 · 智能博弈课题组</span>
           </li>
           <li>
             <span class="lp-year">2014 — 18</span>

@@ -21,12 +21,12 @@ redirect_from:
 
 ## Work Experience
 
-* 2024–present: Xiaomi Robotics Lab
+* 2025–present: Xiaomi Robotics Lab
   * Senior Algorithm Engineer
   * Vision-Language-Action Models (VLA), Agentic AI, Chain-of-Thought, Reinforcement Learning
 * 2017–2018: Institute of Automation, Chinese Academy of Sciences
-  * Research Intern
-  * Reinforcement Learning, Game Theory
+  * Research Intern, State Key Laboratory of Pattern Recognition · Intelligent Game Research Group
+  * Reinforcement Learning and Genetic Algorithms for Real-Time Strategy Games
   * Advisor: Prof. [Junliang Xing](https://pi.cs.tsinghua.edu.cn/lab/people/jlxing/en/)
 
 ## Publications
@@ -48,12 +48,12 @@ redirect_from:
 
 ## 工作经历
 
-* 2024–至今：小米机器人实验室
+* 2025–至今：小米机器人实验室
   * 高级算法工程师
   * 研究方向：视觉-语言-动作模型（VLA）、具身智能体、思维链、强化学习
 * 2017–2018：中国科学院自动化研究所
-  * 科研实习生
-  * 研究方向：强化学习、博弈论
+  * 科研实习生，模式识别国家重点实验室 · 智能博弈课题组
+  * 研究方向：即时战略游戏强化学习、遗传算法
   * 合作导师：[邢军亮](https://pi.cs.tsinghua.edu.cn/lab/people/jlxing/en/) 研究员
 
 ## 论文发表
