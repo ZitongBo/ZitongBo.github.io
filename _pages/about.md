@@ -174,17 +174,72 @@ redirect_from:
   </div>
 </section>
 
-<!-- ===== 04 SELECTED PUBLICATIONS ===== -->
+<!-- ===== 04 RECENT WORK ===== -->
 <section class="landing-section">
   <div class="lang-block-en">
-    <div class="lp-section-label lp-mono">04 / Selected Publications</div>
+    <div class="lp-section-label lp-mono">04 / Projects &amp; Publications</div>
     <h2>Recent Work</h2>
   </div>
   <div class="lang-block-zh">
-    <div class="lp-section-label lp-mono">04 / 代表论文</div>
+    <div class="lp-section-label lp-mono">04 / 项目与论文</div>
     <h2>近期工作</h2>
   </div>
 
+  <div class="landing-pubs">
+    <div class="lp-pub">
+      <div class="lp-pub-year">2026</div>
+      <div class="lang-block-en">
+        <h3>Self-Improving Robot Agents</h3>
+        The agent analyzes failed attempts and rewrites its control code to improve at tasks such as weighing objects and charging batteries.
+      </div>
+      <div class="lang-block-zh">
+        <h3>具身自进化系统</h3>
+        智能体根据真机反馈分析失败原因，改写控制代码，逐步学会称重、给电池充电等操作。
+      </div>
+    </div>
+    <div class="lp-pub">
+      <div class="lp-pub-year">2025</div>
+      <div class="lang-block-en">
+        <h3>Embodied Agent System</h3>
+        The agent breaks instructions into steps and coordinates navigation and manipulation to complete six tasks on real robots, including clearing a table and pouring tea.
+      </div>
+      <div class="lang-block-zh">
+        <h3>具身 Agent 系统</h3>
+        智能体拆解指令并调用导航和操作工具，在真机上完成了整理桌面、倒茶等 6 项任务。
+      </div>
+    </div>
+    <div class="lp-pub">
+      <div class="lp-pub-year">2025</div>
+      <div class="lang-block-en">
+        <h3>Embodied VLM Pretraining and Post-Training</h3>
+        I led development of the training pipeline for a vision-language model that outperformed open-source baselines on eight benchmarks.
+      </div>
+      <div class="lang-block-zh">
+        <h3>具身 VLM 预训练与后训练</h3>
+        我牵头搭建了视觉语言模型的预训练与后训练流程，模型在 8 项基准测试中超过开源基线。
+      </div>
+    </div>
+    <div class="lp-pub">
+      <div class="lp-pub-year">2025</div>
+      <div class="lang-block-en">
+        <h3>Ego-UMI and Mask VLA</h3>
+        I used first-person demonstrations and visual masks to teach a robot to pick up and place objects it had never seen during training.
+      </div>
+      <div class="lang-block-zh">
+        <h3>Ego-UMI 与 Mask VLA</h3>
+        我用第一视角示范数据和视觉掩码训练机器人，让它能抓取和放置训练时未见过的物体。
+      </div>
+    </div>
+  </div>
+  <a class="lp-view-all" href="{{ site.baseurl }}/projects/">
+    <span class="lang-inline-en">View all projects →</span>
+    <span class="lang-inline-zh">查看全部项目 →</span>
+  </a>
+
+  <h3 class="lp-caption lp-mono">
+    <span class="lang-inline-en">Selected Publications</span>
+    <span class="lang-inline-zh">代表论文</span>
+  </h3>
   <div class="landing-pubs">
 
     <div class="lp-pub">
