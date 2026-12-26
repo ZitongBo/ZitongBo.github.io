@@ -23,7 +23,7 @@ The work covers system design, task adaptation, safety boundaries, data return, 
 
 I led the end-to-end workflow for egocentric human manipulation data: collection, automatic annotation, quality control, and policy training. The pipeline processes task videos, extracts keyframes, corrects fisheye imagery, and uses vision-language grounding and segmentation models to annotate objects and task-relevant regions.
 
-By masking hands and arms in human demonstrations, the work reduces the visual gap between egocentric demonstrations and robot deployment. The resulting data supports mask-aware robot policies and has been used in Xiaomi-Robotics-1.
+By masking hands and arms in human demonstrations, the work reduces the visual gap between egocentric demonstrations and robot deployment. The resulting data supports mask-aware robot policies.
 
 ### Embodied VLM Pretraining and Post-training
 
@@ -55,7 +55,7 @@ The system integrates VLN and VLA policies on fixed-arm and mobile dual-arm plat
 
 我负责 ego 视角人类操作数据的完整流程，包括数据采集、自动标注、质量验收和策略训练。数据流程涵盖任务视频处理、关键帧抽取、鱼眼图像校正，以及利用视觉语言定位与分割模型标注物体和任务相关区域。
 
-通过对人手和手臂进行 mask，这项工作尝试缩小人类演示与机器人部署之间的视觉差距。产出的数据可用于训练带 Mask 的机器人策略，并已被 Xiaomi-Robotics-1 使用。
+通过对人手和手臂进行 mask，这项工作尝试缩小人类演示与机器人部署之间的视觉差距。产出的数据可用于训练带 Mask 的机器人策略。
 
 ### 具身 VLM 预训练与后训练
 
