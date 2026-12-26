@@ -190,44 +190,44 @@ redirect_from:
       <div class="lp-pub-year">2026</div>
       <div class="lang-block-en">
         <h3>Self-Improving Robot Agents</h3>
-        The agent analyzes failed attempts and rewrites its control code to improve at tasks such as weighing objects and charging batteries.
+        The agent generates robot control code from a task description, then uses feedback from the robot to diagnose failures and revise the code.
       </div>
       <div class="lang-block-zh">
         <h3>具身自进化系统</h3>
-        智能体根据真机反馈分析失败原因，改写控制代码，逐步学会称重、给电池充电等操作。
+        智能体根据任务描述生成机器人控制代码，再根据真机执行反馈分析失败原因并修改代码。
       </div>
     </div>
     <div class="lp-pub">
       <div class="lp-pub-year">2025</div>
       <div class="lang-block-en">
         <h3>Embodied Agent System</h3>
-        The agent breaks instructions into steps and coordinates navigation and manipulation to complete six tasks on real robots, including clearing a table and pouring tea.
+        The agent breaks language instructions into steps, calls navigation and manipulation tools, and tracks progress throughout the task.
       </div>
       <div class="lang-block-zh">
         <h3>具身 Agent 系统</h3>
-        智能体拆解指令并调用导航和操作工具，在真机上完成了整理桌面、倒茶等 6 项任务。
+        智能体将自然语言指令拆解为执行步骤，按需调用导航和操作工具，并跟踪任务进度。
       </div>
     </div>
     <div class="lp-pub">
       <div class="lp-pub-year">2025</div>
       <div class="lang-block-en">
         <h3>Embodied VLM Pretraining and Post-Training</h3>
-        I led development of the training pipeline for a vision-language model that outperformed open-source baselines on eight benchmarks.
+        I train vision-language models on robot data using pretraining, supervised fine-tuning and reinforcement learning for spatial reasoning, task planning and failure detection.
       </div>
       <div class="lang-block-zh">
         <h3>具身 VLM 预训练与后训练</h3>
-        我牵头搭建了视觉语言模型的预训练与后训练流程，模型在 8 项基准测试中超过开源基线。
+        我用机器人数据对视觉语言模型进行预训练、监督微调和强化学习，重点研究空间推理、任务规划与失败检测。
       </div>
     </div>
     <div class="lp-pub">
       <div class="lp-pub-year">2025</div>
       <div class="lang-block-en">
         <h3>Ego-UMI and Mask VLA</h3>
-        I used first-person demonstrations and visual masks to teach a robot to pick up and place objects it had never seen during training.
+        I collect first-person demonstrations with Ego-UMI and use visual masks to mark target objects and placement areas when training pick-and-place policies.
       </div>
       <div class="lang-block-zh">
         <h3>Ego-UMI 与 Mask VLA</h3>
-        我用第一视角示范数据和视觉掩码训练机器人，让它能抓取和放置训练时未见过的物体。
+        我用 Ego-UMI 采集第一视角操作示范，用视觉掩码标注目标物体和放置区域，训练机器人的抓放策略。
       </div>
     </div>
   </div>
