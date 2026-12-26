@@ -75,7 +75,7 @@ redirect_from:
         <ul class="lp-exp">
           <li>
             <span class="lp-year">2025 —</span>
-            <span class="lp-role">Xiaomi Robotics Lab · Senior Algorithm Engineer</span>
+            <span class="lp-role">Xiaomi Robotics Lab · Senior Algorithm Engineer<br>Future Star Talent Program<br>I train vision-language and action models for mobile manipulators and build agents that improve their strategies through real-world feedback. <a href="{{ site.baseurl }}/cv/#work-experience">View projects →</a></span>
           </li>
           <li>
             <span class="lp-year">2018 — 24</span>
@@ -107,7 +107,7 @@ redirect_from:
         <ul class="lp-exp">
           <li>
             <span class="lp-year">2025 至今</span>
-            <span class="lp-role">小米机器人实验室 · 高级算法工程师</span>
+            <span class="lp-role">小米机器人实验室 · 高级算法工程师<br>未来星人才计划<br>负责移动操作机器人的 VLM/VLA 训练与具身智能体研发，让机器人根据真机执行反馈改进操作策略。<a href="{{ site.baseurl }}/cv/#work-zh">查看项目 →</a></span>
           </li>
           <li>
             <span class="lp-year">2018 — 24</span>
