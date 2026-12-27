@@ -158,6 +158,99 @@
   border-color: var(--lp-accent);
 }
 
+/* Xiaohongshu highlight button (hero) */
+.lp-btn.xhs {
+  border-color: #e0294b;
+  color: #e0294b;
+}
+
+.lp-btn.xhs:hover {
+  background: #e0294b;
+  border-color: #e0294b;
+  color: var(--lp-paper);
+}
+
+/* ===== XIAOHONGSHU FEATURE (below hero) ===== */
+.lp-xhs-feature {
+  margin: -16px 0 64px;
+}
+
+.lp-xhs-card {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 32px;
+  align-items: center;
+  padding: 28px 32px;
+  background: var(--lp-accent-soft);
+  border: 1px solid var(--lp-rule);
+  border-left: 4px solid #e0294b;
+  text-decoration: none !important;
+  transition: all 0.15s;
+}
+
+.lp-xhs-card:hover {
+  color: var(--lp-ink);
+  text-decoration: none !important;
+  background: #e9dccb;
+  box-shadow: 0 10px 28px rgba(26, 22, 19, 0.1);
+  transform: translateY(-2px);
+}
+
+.lp-xhs-card:hover h2,
+.lp-xhs-card:hover p {
+  color: var(--lp-ink);
+}
+
+.lp-xhs-mark {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  width: 84px;
+  height: 84px;
+  border-radius: 14px;
+  background: #e0294b;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.lp-xhs-mark .lp-xhs-mark-cn {
+  font-family: 'Noto Serif SC', Georgia, serif;
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+
+.lp-xhs-mark .lp-xhs-mark-en {
+  font-size: 8px;
+  letter-spacing: 0.24em;
+  opacity: 0.85;
+}
+
+.lp-xhs-body h2 {
+  font-size: 26px;
+  line-height: 1.2;
+  margin: 0 0 8px;
+  max-width: none;
+}
+
+.lp-xhs-body p {
+  margin: 0;
+  max-width: 68ch;
+  color: var(--lp-ink-soft);
+  font-family: 'Noto Serif SC', Georgia, serif;
+}
+
+.lp-xhs-go {
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  border-bottom: 1px solid #e0294b;
+  padding-bottom: 4px;
+}
+
 /* Hero aside (portrait) */
 .landing-hero-aside {
   border-left: 1px solid var(--lp-rule);
@@ -574,6 +667,18 @@ body:has(.landing-page) {
     padding: 24px 24px 60px;
   }
 
+  .lp-xhs-card {
+    grid-template-columns: auto 1fr;
+    gap: 20px;
+    padding: 22px 22px;
+  }
+
+  .lp-xhs-go {
+    grid-column: 1 / -1;
+    justify-self: start;
+    margin-top: 4px;
+  }
+
   .landing-hero {
     grid-template-columns: 1fr;
     gap: 32px;
@@ -621,6 +726,29 @@ body:has(.landing-page) {
   .landing-page .landing__content {
     padding: 16px 16px 48px;
     font-size: 14px;
+  }
+
+  .lp-xhs-feature {
+    margin: 0 0 48px;
+  }
+
+  .lp-xhs-card {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .lp-xhs-mark {
+    width: 68px;
+    height: 68px;
+    border-radius: 12px;
+  }
+
+  .lp-xhs-mark .lp-xhs-mark-cn {
+    font-size: 16px;
+  }
+
+  .lp-xhs-body h2 {
+    font-size: 21px;
   }
 
   .landing-hero .lp-lede {
